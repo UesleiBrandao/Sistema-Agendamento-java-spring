@@ -24,7 +24,7 @@ public class AgendamentoMapper {
 
     public static void merge(Agendamento entity, AgendamentoUpdateRequest req){
         if(req.titulo() != null){
-            entity.setDescricao(req.descricao());
+            entity.setTitulo(req.titulo());
         }
 
         if(req.descricao()!= null){
